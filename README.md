@@ -1,3 +1,3 @@
 # Automated-Underwater-Marine-Debris-and-Anomaly-Detection-System-using-SSS-Imagery
-# **Right now it is in development mode*
+# **Right now it is in development mode**
 underwater marine debris and anomaly detection system using Side-Scan Sonar imagery, with interactive mapping and geospatial visualization.
